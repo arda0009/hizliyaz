@@ -8,26 +8,217 @@
 
 const TEXT_BANK = {
   kolay: [
-    "sabah erken kalkip pencereyi actim ve temiz havayi icime cektim bugun yeni projeler uretmek icin guzel bir gun kahvemi alip masama oturdum klavye sesleri odada yankilanirken odaklanmak cok daha kolay oldu her dogru kelime hizimi biraz daha artirdi",
-    "deniz kenarinda yuruyus yapmak insanin zihnini dinlendirir dalgalarin sesi ve serin ruzgar dusunceleri toparlamaya yardimci olur aksam eve dondugunde yeni fikirler gelistirmek icin kendini cok daha enerjik hissedersin",
-    "teknoloji her gecen gun hayatimizi kolaylastiriyor ancak onemli olan araclari dogru amacla kullanmak planli calisan bir ogrenci kisa surede buyuk mesafe kat edebilir duzenli pratik basarinin en temel anahtaridir",
+    {
+      topic: "Sabah Kahvesi & Odak",
+      text: "sabah erken kalkip pencereyi actim ve temiz havayi icime cektim bugun yeni projeler uretmek icin guzel bir gun kahvemi alip masama oturdum klavye sesleri odada yankilanirken odaklanmak cok daha kolay oldu her dogru kelime hizimi biraz daha artirdi",
+    },
+    {
+      topic: "Sahil Yürüyüşü",
+      text: "deniz kenarinda yuruyus yapmak insanin zihnini dinlendirir dalgalarin sesi ve serin ruzgar dusunceleri toparlamaya yardimci olur aksam eve dondugunde yeni fikirler gelistirmek icin kendini cok daha enerjik hissedersin",
+    },
+    {
+      topic: "Düzenli Pratik",
+      text: "teknoloji her gecen gun hayatimizi kolaylastiriyor ancak onemli olan araclari dogru amacla kullanmak planli calisan bir ogrenci kisa surede buyuk mesafe kat edebilir duzenli pratik basarinin en temel anahtaridir",
+    },
+    {
+      topic: "Gece Treni Yolculuğu",
+      text: "perondan kalkan gece treni raylarin ritmik sesiyle karanlik vadilerden gecti cam kenarinda oturan yolcu defterini acip kucuk notlar aldi uzak koylerin soluk isiklari yagmur damlalariyla camda guzel bir iz birakti",
+    },
+    {
+      topic: "Yağmurlu Kitapçı",
+      text: "disarida saganak yagmur baslayinca kosedeki eski kitapciya sigindik icerisi taze kagit ve kahve kokuyordu ahsap raflarin arasinda dolasirken yillardir aradigimiz o ince romanin kapagini tesadufen fark ettik",
+    },
+    {
+      topic: "Orman Bisiklet Parkuru",
+      text: "sabah serinliginde orman yoluna ciktik cam agaclarinin golgesinde pedal cevirirken kus sesleri bize eslik etti dik yokusun sonunda karsimiza cikan gol manzarasi butun yorgunlugumuzu bir anda unutturdu",
+    },
+    {
+      topic: "Sokak Kedisi Dostluğu",
+      text: "apartmanin girisindeki sari kedi her aksam ayni basamakta beni bekler cantamdan mama kabini cikardigimda kuyrugunu sallayarak etrafimda doner yagmurlu gunlerde bile onun neşesi icimi isitmaya yeter",
+    },
+    {
+      topic: "Eski Atari Salonu",
+      text: "okul cikisinda mahalledeki kucuk salona ugrayip eski piksel oyunlari oynardik arkadaslarla sira beklerken rekor kirma heyecani hic bitmezdi bir jetonla bolum sonuna ulasmak o gunlerde buyuk bir zafer gibiydi",
+    },
+    {
+      topic: "Mutfakta İlk Tarif",
+      text: "pazar ogleden sonra mutfaga girip sifirdan ince hamur acmayi denedim un her yere dagilsa da firindan cikan sicak kokular tum ugrasa degdi ilk deneme bekledigimden daha basarili olunca yuzumde buyuk bir gulumseme belirdi",
+    },
+    {
+      topic: "Yıldızlı Kamp Gecesi",
+      text: "sehir isiklarindan uzak bir yaylada cadirimizi kurduk kamp atesinin etrafinda sicak cay icerken gokyuzu birden acildi samanyolu bulutunun altinda parlayan yildizlari izlemek zamanin nasil gectigini unutturdu",
+    },
+    {
+      topic: "Analog Fotoğraf Makinesi",
+      text: "dedemden kalan eski mekanik kamerayi temizleyip icine yeni bir rulo film taktim her kareyi cekmeden once isigi olcmek ve netligi elle ayarlamak bana sabirli olmayi yeniden ogretti",
+    },
+    {
+      topic: "Sessiz Kütüphane Akşamı",
+      text: "sinav haftasinda kutuphanenin en ust katindaki genis masaya yerlestik tek duyulan ses cevirilen sayfalar ve hafif kalem tikirtisiydi uc saatlik kesintisiz calismanin ardindan tum konular zihnimde yerine oturdu",
+    },
+    {
+      topic: "Hafta Sonu Pazarı",
+      text: "cumartesi sabahi kurulan mahalle pazarinda taze meyve ve baharat kokulari birbirine karisiyordu filemi rengarenk sebzelerle doldurup kosedeki firindan sicak ekmek alarak eve dogru yurudum",
+    },
   ],
   orta: [
-    "Yapay zekâ sistemleri yalnızca büyük modelleri eğitmekten ibaret değildir; temiz veri toplamak, sızıntısız ön işleme kurmak ve kullanıcıya hızlı bir arayüz sunmak mühendisliğin kalbidir.",
-    "FastAPI ile geliştirilen modern servisler, Pydantic doğrulaması sayesinde gelen istekleri saniyeler içinde kontrol eder ve otomatik OpenAPI dokümantasyonu üretir. Doğru mimari kurulduğunda bakım maliyeti hızla düşer.",
-    "Sakarya ve Ankara arasında devam eden eğitim yolculuğunda gerçek problemler çözen projeler üretmek, teorik bilgiyi pratiğe dökmenin en etkili yoludur. Her satır kod yeni bir deneyim kazandırır.",
+    {
+      topic: "Yapay Zekâ Mühendisliği",
+      text: "Yapay zekâ sistemleri yalnızca büyük modelleri eğitmekten ibaret değildir; temiz veri toplamak, sızıntısız ön işleme kurmak ve kullanıcıya hızlı bir arayüz sunmak mühendisliğin kalbidir.",
+    },
+    {
+      topic: "FastAPI Mimarisi",
+      text: "FastAPI ile geliştirilen modern servisler, Pydantic doğrulaması sayesinde gelen istekleri saniyeler içinde kontrol eder ve otomatik OpenAPI dokümantasyonu üretir. Doğru mimari kurulduğunda bakım maliyeti hızla düşer.",
+    },
+    {
+      topic: "Eğitim & Üretim Yolculuğu",
+      text: "Sakarya ve Ankara arasında devam eden eğitim yolculuğunda gerçek problemler çözen projeler üretmek, teorik bilgiyi pratiğe dökmenin en etkili yoludur. Her satır kod yeni bir deneyim kazandırır.",
+    },
+    {
+      topic: "James Webb Teleskobu",
+      text: "Uzayın derinliklerine kızılötesi gözlerle bakan James Webb Teleskobu, evrenin ilk yüz milyon yılındaki genç galaksilerden gelen zayıf ışığı yakalıyor. Altın kaplı altıgen aynaları mutlak sıfıra yakın sıcaklıkta çalışıyor.",
+    },
+    {
+      topic: "Derin Okyanus Işıkları",
+      text: "Güneş ışığının ulaşamadığı iki bin metre derinlikte yaşayan canlıların büyük bölümü kendi ışığını biyolüminesans kimyasıyla üretir. Bu soğuk mavi parıltı kimi zaman av çekmek, kimi zaman da tehlikeden kaçmak için kullanılır.",
+    },
+    {
+      topic: "Mimar Sinan ve Akustik",
+      text: "Süleymaniye Camii inşa edilirken kubbe etrafına yerleştirilen içi boş ses küpleri, konuşma frekanslarının duvarlarda yankılanıp boğulmasını engeller. Yüzyıllar önce yapılan bu pasif akustik hesap günümüz mühendislerini hâlâ şaşırtıyor.",
+    },
+    {
+      topic: "Uyku ve Hafıza Pekiştirme",
+      text: "Gün içinde öğrendiğimiz karmaşık bilgiler uyku sırasında hipokampustan beyin kabuğuna taşınarak kalıcı hâle gelir. Özellikle derin uyku evresini kesintiye uğratmak, ertesi gün problem çözme hızını belirgin biçimde düşürür.",
+    },
+    {
+      topic: "Satrançta Zaman Baskısı",
+      text: "Büyükustalar açılış teorisinde ilk on beş hamleyi neredeyse ezberden oynar; asıl savaş konuma özgü planlar kurulduğunda başlar. Saatte yalnızca saniyeler kaldığında ise sezgi ve desen tanıma becerisi öne çıkar.",
+    },
+    {
+      topic: "Kahve Kavurma Kimyası",
+      text: "Yeşil kahve çekirdekleri yüksek ısıya girdiğinde şeker ve amino asitler Maillard reaksiyonuna girerek yüzlerce aromatik bileşik oluşturur. Kavurma süresindeki on saniyelik fark bile fincandaki asidite ve gövdeyi tamamen değiştirir.",
+    },
+    {
+      topic: "Bağımsız Oyun Tasarımı",
+      text: "Küçük ekiplerle yapılan bağımsız oyunları unutulmaz kılan şey gerçekçi grafiklerden çok vuruş hissi ve akıcı kontrol tepkisidir. Karakter zıpladığında eklenen iki karelik esneme animasyonu bile oyunu bambaşka hissettirir.",
+    },
+    {
+      topic: "İpek Yolu Kervansarayları",
+      text: "Orta Çağ boyunca Çin'den Akdeniz'e uzanan ticaret hatlarında tüccarlar her otuz kilometrede bir taş kervansaraylarda konaklardı. Bu yapılar yalnızca güvenlik değil, farklı kültürlerden bilginin ve buluşların takas edildiği duraklardı.",
+    },
+    {
+      topic: "Ses Mühendisliği ve Armonik",
+      text: "Aynı notayı basan bir piyano ile bir kemanın kulağa tamamen farklı gelmesinin sebebi temel frekansın üzerine eklenen armonik doğuşkanlardır. Ekolayzer ayarları aslında bu frekans dengesini sahnenin karakterine göre yeniden şekillendirir.",
+    },
+    {
+      topic: "İskenderiye Kütüphanesi",
+      text: "Antik dünyanın en büyük bilgi merkezi olan İskenderiye Kütüphanesi'nde limana yanaşan her gemideki el yazmaları kopyalanır ve raflara eklenirdi. Arşimet ve Eratosthenes gibi bilginler dünyanın çevresini bu arşivlerde hesapladı.",
+    },
   ],
   zor: [
-    "2026 yılı itibarıyla PriceLens motoru, %98,4 doğruluk ve 128GB vs 256GB çakışma korumasıyla 14.500+ ilanı 0,42 saniyede kümeledi! Z-Skoru < -1,50 olduğunda 'Gerçek Fırsat' etiketi üretilir.",
-    "Dikkat: StandardScaler().fit_transform(X) işlemini train_test_split() öncesinde uygularsanız, test seti istatistikleri eğitime sızar (Data Leakage); sonuç sahte %100 başarı olur!",
-    "HTTP 429 (Too Many Requests) hatasıyla karşılaşıldığında üstel geri çekilme (exponential backoff: 1s, 2s, 4s, 8s) uygulamak, API limitlerini aşmadan güvenli veri akışı sağlar.",
+    {
+      topic: "PriceLens Z-Skor Analizi",
+      text: "2026 yılı itibarıyla PriceLens motoru, %98,4 doğruluk ve 128GB vs 256GB çakışma korumasıyla 14.500+ ilanı 0,42 saniyede kümeledi! Z-Skoru < -1,50 olduğunda 'Gerçek Fırsat' etiketi üretilir.",
+    },
+    {
+      topic: "ML Veri Sızıntısı Uyarısı",
+      text: "Dikkat: StandardScaler().fit_transform(X) işlemini train_test_split() öncesinde uygularsanız, test seti istatistikleri eğitime sızar (Data Leakage); sonuç sahte %100 başarı olur!",
+    },
+    {
+      topic: "API Hız Sınırı & Backoff",
+      text: "HTTP 429 (Too Many Requests) hatasıyla karşılaşıldığında üstel geri çekilme (exponential backoff: 1s, 2s, 4s, 8s) uygulamak, API limitlerini aşmadan güvenli veri akışı sağlar.",
+    },
+    {
+      topic: "Voyager 1 Yıldızlararası Görev",
+      text: "5 Eylül 1977'de fırlatılan Voyager 1, bugün Dünya'dan 24,5 milyar km uzaklıkta (~22,7 ışık saati) ilerliyor; 45+ yıllık plütonyum jeneratörü hâlâ 220W civarı güçle 160 bit/sn telemetri yolluyor.",
+    },
+    {
+      topic: "CRISPR-Cas9 Gen Düzenleme",
+      text: "CRISPR-Cas9 kompleksi, 20 nükleotidlik rehber RNA (gRNA) eşleşmesini bulduğunda DNA çift sarmalında PAM dizisi (5'-NGG-3') bitişiğinde kesim yapar; hedef dışı mutasyon riski < %0,5 düzeyine indirgenebilir.",
+    },
+    {
+      topic: "Kriptografi & Bcrypt Tuzlama",
+      text: "Parola hash'lemede salt uzunluğu 16 byte (128-bit) tutulmazsa gökkuşağı tabloları saniyede 10^9 deneme yapabilir; bcrypt cost=12 ayarı her doğrulamayı ~250ms kılarak kaba kuvvet saldırısını kilitler.",
+    },
+    {
+      topic: "CERN Büyük Hadron Çarpıştırıcısı",
+      text: "27 km çevreli süperiletken halkada -271,3°C sıcaklıkta tutulan 1.232 dipol mıknatıs, proton demetlerini ışık hızının %99,9999991'ine çıkarıp 13,6 TeV enerjiyle saniyede 40 milyon kez çarpıştırır.",
+    },
+    {
+      topic: "Formula 1 Telemetri & G-Kuvveti",
+      text: "Monza düzlüğünde 342 km/s hıza ulaşan bir F1 aracı, 1. virajda 110 metrede 5,4G yavaşlama üretir; 1.200°C'ye çıkan karbon fren diskleri ve 300+ sensör 400 Hz frekansla pit duvarına veri akıtır.",
+    },
+    {
+      topic: "Mariana Çukuru Hidrostatik Basınç",
+      text: "Challenger Deep tabanında (10.984 m derinlik) su sütununun oluşturduğu basınç 1.086 bar'a ulaşır; bu değer deniz seviyesindeki 1 atm atmosfer basıncının 1.072 katından fazladır!",
+    },
+    {
+      topic: "Bileşik Getiri vs Enflasyon",
+      text: "Nominal yıllık %24 getiri sağlayan bir portföy, %18 enflasyon ortamında reel olarak yalnızca [(1,24 / 1,18) - 1] = %5,08 büyür; net alım gücünü görmek için logaritmik deflatör şarttır.",
+    },
+    {
+      topic: "Kuantum Hata Düzeltme Eşiği",
+      text: "Yüzey kodu (Surface Code) mimarisinde fiziksel kübit kapı hatası %0,1'in altına çekilmediği sürece, 1 mantıksal kübit (logical qubit) için 1.000+ fiziksel kübit gerekebilir; T1 koherans süresi kritiktir.",
+    },
+    {
+      topic: "Nöroplastisite ve Miyelinleşme",
+      text: "Zorlayıcı bir motor beceri 10+ gün boyunca bilinçli tekrar edildiğinde oligodendrositler akson çevresindeki miyelin kılıfını kalınlaştırır; sinaptik iletim hızı 2 m/s'den 120 m/s'ye kadar fırlayabilir.",
+    },
   ],
   kod: [
-    "from fastapi import FastAPI app = FastAPI() @app.get('/health') def health(): return {'status': 'ok', 'wpm': 95} pipe = Pipeline([('sc', StandardScaler()), ('rf', RandomForestClassifier())])",
-    "const match = scores.filter(x => x.wpm >= 60).map(u => ({ name: u.id, net: u.ok - u.err })); git commit -m 'feat: add multiplayer typing arena' && git push origin main",
-    "import pandas as pd df = pd.read_csv('data.csv', encoding='utf-8-sig') X_train, X_test = train_test_split(df, test_size=0.2, random_state=42)",
+    {
+      topic: "FastAPI + Scikit-learn Pipeline",
+      text: "from fastapi import FastAPI app = FastAPI() @app.get('/health') def health(): return {'status': 'ok', 'wpm': 95} pipe = Pipeline([('sc', StandardScaler()), ('rf', RandomForestClassifier())])",
+    },
+    {
+      topic: "JavaScript Filter & Git Flow",
+      text: "const match = scores.filter(x => x.wpm >= 60).map(u => ({ name: u.id, net: u.ok - u.err })); git commit -m 'feat: add multiplayer typing arena' && git push origin main",
+    },
+    {
+      topic: "Pandas & Train/Test Split",
+      text: "import pandas as pd df = pd.read_csv('data.csv', encoding='utf-8-sig') X_train, X_test = train_test_split(df, test_size=0.2, random_state=42)",
+    },
+    {
+      topic: "Python Asyncio HTTPX Gather",
+      text: "async def fetch_all(urls): async with httpx.AsyncClient(timeout=8.0) as client: tasks = [client.get(u) for u in urls] return await asyncio.gather(*tasks, return_exceptions=True)",
+    },
+    {
+      topic: "SQL Window Rank Sorgusu",
+      text: "SELECT user_id, wpm, DENSE_RANK() OVER (PARTITION BY mode ORDER BY wpm DESC) AS rank_no FROM match_logs WHERE accuracy >= 95.0 ORDER BY created_at DESC LIMIT 20;",
+    },
+    {
+      topic: "Pytest Fixture & TestClient",
+      text: "@pytest.fixture def api(): with TestClient(app) as c: yield c def test_match_score(api): res = api.post('/match', json={'title': 'RTX 4060 8GB'}); assert res.status_code == 200",
+    },
+    {
+      topic: "React Debounce Custom Hook",
+      text: "useEffect(() => { const id = setTimeout(() => setQuery(raw.trim()), 240); return () => clearTimeout(id); }, [raw]); const rows = useMemo(() => filterItems(data, query), [data, query]);",
+    },
+    {
+      topic: "Docker Multi-Stage Build",
+      text: "FROM python:3.12-slim AS runner WORKDIR /app COPY --from=builder /wheels /wheels RUN pip install --no-cache /wheels/* && rm -rf /wheels CMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\"]",
+    },
+    {
+      topic: "TypeScript Generic TTL Cache",
+      text: "class TtlCache<T> { private map = new Map<string, { val: T; exp: number }>(); get(k: string): T | null { const hit = this.map.get(k); return hit && hit.exp > Date.now() ? hit.val : null; } }",
+    },
+    {
+      topic: "WebRTC PeerJS DataChannel",
+      text: "const conn = peer.connect(roomId, { reliable: true }); conn.on('open', () => conn.send({ type: 'start_match', seed: Date.now(), words: pack })); conn.on('data', handleRemoteState);",
+    },
+    {
+      topic: "Python Regex Log Parser",
+      text: "PAT = re.compile(r'^(?P<ip>\\S+) .* \"(?P<method>GET|POST) (?P<path>\\S+)\" (?P<code>\\d{3})') hits = [m.groupdict() for line in logs if (m := PAT.match(line)) and m['code'] == '500']",
+    },
+    {
+      topic: "TF-IDF Cosine Retrieval",
+      text: "vec = TfidfVectorizer(ngram_range=(3, 5), analyzer='char_wb') mat = vec.fit_transform(titles) sims = cosine_similarity(mat[0:1], mat[1:]).flatten() best_idx = int(sims.argmax())",
+    },
   ],
 };
+
+const RECENT_PICK_IDX = { kolay: [], orta: [], zor: [], kod: [] };
+let currentTopic = "";
 
 const DIFF_MULTIPLIER = { kolay: 1.0, orta: 1.25, zor: 1.55, kod: 1.7 };
 const AI_WPM_PRESETS = { kolay: 34, orta: 56, zor: 82, kod: 65 };
@@ -226,16 +417,39 @@ function burstCelebrationConfetti() {
 /* ==========================================================================
    Metin Seçimi & Yükleme
    ========================================================================== */
-function pickText(diff, extraJoin = false) {
+function pickEntry(diff) {
   const bank = TEXT_BANK[diff] || TEXT_BANK.orta;
-  const text = bank[Math.floor(Math.random() * bank.length)];
-  if (!extraJoin) return text.split(/\s+/);
-  const second = bank[(bank.indexOf(text) + 1) % bank.length];
-  return (text + " " + second).split(/\s+/);
+  const recent = RECENT_PICK_IDX[diff] || (RECENT_PICK_IDX[diff] = []);
+  let candidates = bank.map((_, i) => i).filter((i) => !recent.includes(i));
+  if (!candidates.length) {
+    const last = recent[recent.length - 1];
+    recent.length = 0;
+    candidates = bank.map((_, i) => i).filter((i) => bank.length <= 1 || i !== last);
+  }
+  const idx = candidates[Math.floor(Math.random() * candidates.length)];
+  recent.push(idx);
+  const raw = bank[idx];
+  return typeof raw === "string" ? { topic: DIFF_LABELS[diff] || "Metin", text: raw } : raw;
+}
+
+function pickText(diff, extraJoin = false, updateTopic = true) {
+  const first = pickEntry(diff);
+  if (updateTopic) {
+    currentTopic = first.topic;
+    const topicEl = el("hz-topic-badge");
+    if (topicEl) topicEl.textContent = `Konu: ${currentTopic}`;
+  }
+  if (!extraJoin) return first.text.split(/\s+/);
+  const second = pickEntry(diff);
+  return (first.text + " " + second.text).split(/\s+/);
 }
 
 function loadPassage(customWords = null) {
-  words = customWords || pickText(difficulty, gameMode === "timed");
+  words = customWords || pickText(difficulty, gameMode === "timed", true);
+  if (customWords) {
+    const topicEl = el("hz-topic-badge");
+    if (topicEl) topicEl.textContent = "Konu: Özel Oda Metni";
+  }
   wordResults = new Array(words.length).fill(null);
   stateA = { idx: 0, ok: 0, err: 0, wpm: 0, acc: 100, done: false };
   stateB = { idx: 0, ok: 0, err: 0, wpm: 0, acc: 100, done: false };
@@ -1130,7 +1344,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Süreye karşı modunda metin bitmeye yakınsa kesintisiz ekle
     if (gameMode === "timed" && me.idx >= words.length - 6) {
-      const more = pickText(difficulty, false);
+      const more = pickText(difficulty, false, true);
       words = words.concat(more);
       wordResults = wordResults.concat(new Array(more.length).fill(null));
     }
